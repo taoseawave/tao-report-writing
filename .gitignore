@@ -1,0 +1,4 @@
+**/references/local/
+*.private.md
+.DS_Store
+Thumbs.db
