@@ -1,0 +1,6 @@
+interface:
+  display_name: "TaoReportWriting"
+  short_description: "依据用户定稿样本优化中文工程技术报告的逻辑关系与表达方式"
+  default_prompt: "Use $tao-report-writing to revise this Chinese technical report passage while preserving its technical meaning and evidence strength."
+policy:
+  allow_implicit_invocation: true
